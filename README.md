@@ -9,7 +9,9 @@ A living repository of daily AI + Amazon Connect use-case ideas, architectures, 
 ├── ideas/
 │   └── YYYY-MM-DD/
 │       ├── README.md          # Day's overview
-│       └── idea-name.md       # Individual idea write-up
+│       └── idea-name/
+│           ├── README.md      # Full architecture document
+│           └── assets/        # Diagrams, images, static files
 ├── templates/
 │   └── idea-template.md       # Reusable markdown template
 ├── backlog/
@@ -17,6 +19,19 @@ A living repository of daily AI + Amazon Connect use-case ideas, architectures, 
 ├── .gitignore
 └── README.md                  # This file
 ```
+
+## Reference Example
+
+**[2026-06-09 — Cross-Channel Retail Concierge](ideas/2026-06-09/)**
+
+The first daily idea: a fully autonomous, omnichannel AI concierge for a global fashion retailer. Demonstrates WhatsApp → Voice → SMS handoffs with persistent AI agent context, real-time sentiment guardrails, proactive outbound outreach, and a complete cost model from 1K to 100K contacts/day.
+
+- **Channels:** WhatsApp, Voice, SMS, Web Chat
+- **AI:** Connect AI Agents (Bedrock), Amazon Q in Connect, Contact Lens, Lex
+- **Outbound:** Connect Outbound Campaigns v2 for proactive delivery-delay alerts
+- **Diagrams:** Full Mermaid architecture diagram + channel-switch sequence diagram
+
+This is the template to follow for all future daily ideas.
 
 ## How to Navigate
 
@@ -35,10 +50,11 @@ Common tags you'll find in idea files:
 ## Contributing a Daily Idea
 
 1. Create a new folder: `ideas/YYYY-MM-DD/`
-2. Copy `templates/idea-template.md` into the folder
+2. Copy `templates/idea-template.md` into a subfolder: `ideas/YYYY-MM-DD/idea-name/README.md`
 3. Fill in each section — especially the Architecture Diagram and Think Big scaling note
 4. Update `ideas/YYYY-MM-DD/README.md` with the day's index
-5. Commit and push
+5. Update this root README to link to the new entry
+6. Commit and push
 
 ---
 
