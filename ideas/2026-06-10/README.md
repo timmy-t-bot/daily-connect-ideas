@@ -21,5 +21,5 @@ A fully autonomous health concierge that monitors patient wellness data, proacti
 
 ---
 
-*Next idea → [2026-06-11](../2026-06-11/) (when published)*
+*Next idea → [2026-06-11](../2026-06-11/)*
 *Previous idea ← [2026-06-09](../2026-06-09/)*

@@ -22,6 +22,16 @@ A living repository of daily AI + Amazon Connect use-case ideas, architectures, 
 
 ## Reference Examples
 
+**[2026-06-11 — Autonomous Claims Fraud Intelligence Center](ideas/2026-06-11/)**
+
+Day 3 moves into insurance fintech: a real-time, multi-channel AI defense center that detects, investigates, and resolves claims fraud before payouts occur. The system combines graph-neural-network fraud scoring on Amazon Neptune, Bedrock vision analysis for manipulated evidence photos, adaptive AI voice interviews with behavioral biometrics, and automated fast-track settlement for honest claimants. SIU investigators get Amazon Q copilot support with full dossiers, while Connect Cases tracks every investigation across email, web chat, social media, voice, and SMS.
+
+- **Channels:** Email, Web Chat, Social Media, Voice, SMS
+- **AI:** Connect AI Agents (Bedrock), Amazon Q in Connect, Contact Lens, SageMaker GNN, Textract, Bedrock Guardrails
+- **Outbound:** Connect Outbound Campaigns v2 for fraud-alert notifications and settlement-offer delivery
+- **Integrations:** Verisk ISO ClaimSearch, DMV/NMVITS, Plaid banking APIs, IoT telematics, social media (public data), DocuSign
+- **Diagrams:** Full Mermaid architecture diagram with 9 subgraphs, fraud-graph legend, SIU escalation flow
+
 **[2026-06-10 — AI-Powered Proactive Health Concierge](ideas/2026-06-10/)**
 
 Day 2 flips the model from reactive to proactive healthcare. A fully autonomous health concierge monitors EHRs, wearables, and pharmacy data to predict readmissions before they happen, proactively reaches out to patients, handles routine inquiries autonomously, and escalates to nurses with full clinical context only when thresholds are breached. Built for HIPAA compliance with encrypted audit trails and strict PHI guardrails.
@@ -66,4 +76,4 @@ Common tags you'll find in idea files:
 
 ---
 
-*Last updated: 2026-06-09*
+*Last updated: 2026-06-11*
