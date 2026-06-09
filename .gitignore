@@ -1,0 +1,23 @@
+# Editor / OS
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+*~
+
+# Node / Python build artifacts (if we add generators later)
+node_modules/
+__pycache__/
+dist/
+build/
+
+# DrawIO temp files
+*.drawio.bkp
+
+# Local env files
+.env
+.env.local
+
+# Misc
+*.log
