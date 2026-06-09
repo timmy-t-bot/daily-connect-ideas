@@ -20,7 +20,17 @@ A living repository of daily AI + Amazon Connect use-case ideas, architectures, 
 └── README.md                  # This file
 ```
 
-## Reference Example
+## Reference Examples
+
+**[2026-06-10 — AI-Powered Proactive Health Concierge](ideas/2026-06-10/)**
+
+Day 2 flips the model from reactive to proactive healthcare. A fully autonomous health concierge monitors EHRs, wearables, and pharmacy data to predict readmissions before they happen, proactively reaches out to patients, handles routine inquiries autonomously, and escalates to nurses with full clinical context only when thresholds are breached. Built for HIPAA compliance with encrypted audit trails and strict PHI guardrails.
+
+- **Channels:** Voice, SMS, WhatsApp, Email
+- **AI:** Connect AI Agents (Bedrock), Amazon Q in Connect, Contact Lens, SageMaker custom risk models
+- **Outbound:** Connect Outbound Campaigns v2 for risk-stratified proactive wellness checks and appointment reminders
+- **Integrations:** Epic/Cerner FHIR, Surescripts pharmacy, Apple HealthKit/Fitbit wearables
+- **Diagrams:** Full Mermaid architecture diagram with 8 subgraphs, HIPAA data-flow legend
 
 **[2026-06-09 — Cross-Channel Retail Concierge](ideas/2026-06-09/)**
 
@@ -30,8 +40,6 @@ The first daily idea: a fully autonomous, omnichannel AI concierge for a global 
 - **AI:** Connect AI Agents (Bedrock), Amazon Q in Connect, Contact Lens, Lex
 - **Outbound:** Connect Outbound Campaigns v2 for proactive delivery-delay alerts
 - **Diagrams:** Full Mermaid architecture diagram + channel-switch sequence diagram
-
-This is the template to follow for all future daily ideas.
 
 ## How to Navigate
 
